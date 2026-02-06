@@ -5,7 +5,7 @@ import {list , ajouterSalutation} from "../models/salutations.model.js"
    export const lists = async (req,res)=>{
     try {
         const result = await list();
-        res.status(200).json(result); // renvoie même un tableau vide
+        res.status(200).json(result); 
     } catch (error) {
         res.status(500).json({message: "erreur de la fonction list", path:"controllers/salutations"});
     }
